@@ -1,0 +1,27 @@
+name = "whale-picbed"
+main = "src/worker.ts"
+compatibility_date = "2026-04-29"
+workers_dev = true
+
+[vars]
+# 留空时自动使用当前访问域名，例如 https://xxx.workers.dev。
+# 绑定自定义域名后可改成 "https://img.example.com"。
+APP_ORIGIN = ""
+OIDC_ISSUER = ""
+OIDC_CLIENT_ID = ""
+OIDC_SCOPE = "openid profile email"
+OIDC_ADMIN_ROLE = "admin"
+R2_FREE_STORAGE_BYTES = "10737418240"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "whale-picbed-images"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "whale-picbed-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "00000000000000000000000000000000"

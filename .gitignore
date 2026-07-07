@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+.admin-password
+dist/
+.DS_Store
+wrangler.production.toml

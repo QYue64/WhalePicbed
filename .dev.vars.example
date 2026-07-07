@@ -1,0 +1,4 @@
+# 本地开发用。复制为 .dev.vars 后填写真实值。
+SESSION_SECRET=replace-with-a-long-random-secret
+OIDC_CLIENT_SECRET=replace-with-your-oidc-client-secret
+
